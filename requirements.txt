@@ -1,0 +1,24 @@
+# CompanyIntel Dependencies
+
+# AI & Analysis
+openai>=1.0.0
+
+# Web Scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+selenium>=4.15.0
+
+# Data Processing
+pandas>=2.0.0
+python-dateutil>=2.8.0
+
+# Environment & Configuration
+python-dotenv>=1.0.0
+
+# CLI & Output
+rich>=13.0.0
+tabulate>=0.9.0
+
+# Future additions (commented for now)
+# flask>=3.0.0  # For API
+# streamlit>=1.30.0  # For quick web UI
